@@ -8,8 +8,8 @@ Proyek ini dikerjakan untuk Ujian Tengah Semester (UTS) mata kuliah Pemrograman 
 
 | | |
 |---|---|
-| Nama | Noor Azkia Salsabila |
-| NIM | 240104040183 |
+| Nama | Hafidzatun Aulia Safitri |
+| NIM | 240104040184 |
 | Kelas | TI 24 B |
 | Program Studi | Teknologi Informasi |
 | Fakultas | Dakwah dan Ilmu Komunikasi |
